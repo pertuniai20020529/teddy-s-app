@@ -1,0 +1,5 @@
+{
+  "name": "Handwriting to Word",
+  "description": "Scan handwritten text from images and export it directly to a Microsoft Word document using Gemini AI.",
+  "requestFramePermissions": ["camera"]
+}
